@@ -8,8 +8,8 @@
 
     // Constants
     const CONSTANTS = {
-        PHONE_1: '+998901234567',
-        PHONE_2: '+998937654321',
+        PHONE_1: '+998880336866',
+        PHONE_2: '+998781136116',
         CLIENTS_SERVED: 1273,
         ANIMATION_DURATION: 2000,
         SCROLL_THRESHOLD: 100,
@@ -110,6 +110,8 @@
             
             // Phone tooltip
             phone_tooltip_title: 'Выберите номер:',
+            phone_main: 'Основной',
+            phone_secondary: 'Дополнительный',
             
             // Map
             map_title: 'Местоположение офиса Global Consalt на карте'
@@ -168,7 +170,7 @@
             stat_clients: 'Clients Served',
             stat_experience: 'Years of Experience',
             stat_projects: 'Projects per Year',
-            stat_success: '% Successful Admissions',
+            stat_success: 'Successful Admissions',
             
             // Contacts section
             contacts_title: 'Contacts',
@@ -196,6 +198,8 @@
             
             // Phone tooltip
             phone_tooltip_title: 'Choose number:',
+            phone_main: 'Main',
+            phone_secondary: 'Secondary',
             
             // Map
             map_title: 'Global Consalt office location on the map'
@@ -254,7 +258,7 @@
             stat_clients: 'Xizmat ko\'rsatilgan mijozlar',
             stat_experience: 'Yillik tajriba',
             stat_projects: 'Yiliga loyihalar',
-            stat_success: '% muvaffaqiyatli qabullar',
+            stat_success: 'Muvaffaqiyatli qabullar',
             
             // Contacts section
             contacts_title: 'Kontaktlar',
@@ -282,6 +286,8 @@
             
             // Phone tooltip
             phone_tooltip_title: 'Raqamni tanlang:',
+            phone_main: 'Asosiy',
+            phone_secondary: 'Qo\'shimcha',
             
             // Map
             map_title: 'Xaritada Global Consalt ofisi joylashuvi'
@@ -317,6 +323,7 @@
         setupIntersectionObserver();
         setupScrollHandler();
         setupModalHandlers();
+        setupPhoneDropdown();
         setupPhoneTooltip();
         setupFormValidation();
         setupAccessibility();
@@ -481,7 +488,6 @@
         });
 
         // Window events
-        window.addEventListener('scroll', throttle(handleScroll, 10));
         window.addEventListener('resize', debounce(handleResize, 250));
         
         // Close mobile menu when clicking outside
@@ -1080,6 +1086,122 @@
         announcer.setAttribute('aria-atomic', 'true');
         announcer.className = 'sr-only';
         document.body.appendChild(announcer);
+    }
+
+    /**
+     * Setup phone dropdown functionality
+     */
+    function setupPhoneDropdown() {
+        // Hero phone dropdown
+        const callButton = document.getElementById('call-button');
+        const phoneDropdown = document.getElementById('phone-dropdown');
+        
+        if (callButton && phoneDropdown) {
+            setupSinglePhoneDropdown(callButton, phoneDropdown);
+        }
+        
+        // Contacts phone dropdown
+        const contactsCallButton = document.getElementById('contacts-call-button');
+        const contactsPhoneDropdown = document.getElementById('contacts-phone-dropdown');
+        
+        if (contactsCallButton && contactsPhoneDropdown) {
+            setupSinglePhoneDropdown(contactsCallButton, contactsPhoneDropdown);
+        }
+        
+        // Close dropdown when clicking outside
+        document.addEventListener('click', (e) => {
+            const isClickOnDropdown = e.target.closest('.phone-dropdown') || 
+                                    e.target.closest('#call-button') || 
+                                    e.target.closest('#contacts-call-button');
+            
+            if (!isClickOnDropdown) {
+                closeAllPhoneDropdowns();
+            }
+        });
+        
+        // Close dropdown on escape key
+        document.addEventListener('keydown', (e) => {
+            if (e.key === 'Escape') {
+                const openDropdown = document.querySelector('.phone-dropdown.show');
+                if (openDropdown) {
+                    closeAllPhoneDropdowns();
+                    // Focus the relevant button
+                    if (openDropdown.id === 'phone-dropdown') {
+                        document.getElementById('call-button')?.focus();
+                    } else if (openDropdown.id === 'contacts-phone-dropdown') {
+                        document.getElementById('contacts-call-button')?.focus();
+                    }
+                }
+            }
+        });
+    }
+    
+    /**
+     * Setup individual phone dropdown
+     */
+    function setupSinglePhoneDropdown(button, dropdown) {
+        // Toggle dropdown on button click
+        button.addEventListener('click', (e) => {
+            e.preventDefault();
+            e.stopPropagation();
+            
+            const isOpen = dropdown.classList.contains('show');
+            
+            // Close any other open dropdowns first
+            closeAllPhoneDropdowns();
+            
+            if (!isOpen) {
+                showSinglePhoneDropdown(button, dropdown);
+            }
+        });
+        
+        // Handle focus management for keyboard navigation
+        const phoneOptions = dropdown.querySelectorAll('.phone-option');
+        phoneOptions.forEach((option, index) => {
+            option.addEventListener('keydown', (e) => {
+                if (e.key === 'ArrowDown') {
+                    e.preventDefault();
+                    const nextOption = phoneOptions[index + 1] || phoneOptions[0];
+                    nextOption.focus();
+                } else if (e.key === 'ArrowUp') {
+                    e.preventDefault();
+                    const prevOption = phoneOptions[index - 1] || phoneOptions[phoneOptions.length - 1];
+                    prevOption.focus();
+                }
+            });
+        });
+    }
+    
+    /**
+     * Show single phone dropdown
+     */
+    function showSinglePhoneDropdown(button, dropdown) {
+        dropdown.classList.add('show');
+        button.classList.add('active');
+        button.setAttribute('aria-expanded', 'true');
+        
+        // Focus first phone option
+        const firstOption = dropdown.querySelector('.phone-option');
+        if (firstOption) {
+            setTimeout(() => firstOption.focus(), 100);
+        }
+    }
+    
+    /**
+     * Close all phone dropdowns
+     */
+    function closeAllPhoneDropdowns() {
+        const allDropdowns = document.querySelectorAll('.phone-dropdown');
+        const allButtons = document.querySelectorAll('#call-button, #contacts-call-button');
+        
+        allDropdowns.forEach(dropdown => {
+            dropdown.classList.remove('show');
+        });
+        
+        allButtons.forEach(button => {
+            button.classList.remove('active');
+            button.setAttribute('aria-expanded', 'false');
+        });
     }
 
     /**
