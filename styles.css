@@ -51,6 +51,12 @@ select {
     --color-border: rgba(148, 163, 184, 0.2);
     --color-shadow: rgba(0, 0, 0, 0.1);
     
+    /* Korean theme colors */
+    --color-korean-red: #dc267f;
+    --color-korean-blue: #228be6;
+    --color-korean-gold: #ffc107;
+    --korean-gradient: linear-gradient(135deg, var(--color-korean-red), var(--color-korean-blue), var(--color-korean-gold));
+    
     /* Spacing */
     --space-xs: 0.5rem;
     --space-sm: 1rem;
@@ -1143,6 +1149,203 @@ select {
 .service-card__description {
     color: var(--color-text-muted);
     line-height: 1.6;
+}
+
+/* ===== TEAM SECTION ===== */
+.team {
+    padding: var(--space-xl) 0;
+    background: var(--color-surface);
+    position: relative;
+    overflow: hidden;
+}
+
+.team::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 200px;
+    background: linear-gradient(135deg, 
+        rgba(220, 38, 127, 0.1) 0%, 
+        rgba(34, 139, 230, 0.1) 50%, 
+        rgba(255, 193, 7, 0.1) 100%);
+    opacity: 0.6;
+    z-index: 1;
+}
+
+.team .container {
+    position: relative;
+    z-index: 2;
+}
+
+.team__content {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: var(--space-xl);
+    align-items: center;
+    margin-top: var(--space-lg);
+}
+
+.team__image {
+    position: relative;
+    border-radius: var(--radius-xl);
+    overflow: hidden;
+    box-shadow: var(--shadow-xl);
+    background: linear-gradient(135deg, 
+        rgba(220, 38, 127, 0.2), 
+        rgba(34, 139, 230, 0.2));
+    padding: 4px;
+}
+
+.team__image::before {
+    content: '';
+    position: absolute;
+    top: -2px;
+    left: -2px;
+    right: -2px;
+    bottom: -2px;
+    background: linear-gradient(135deg, 
+        #dc267f, #228be6, #ffc107);
+    border-radius: var(--radius-xl);
+    z-index: -1;
+    opacity: 0.7;
+}
+
+.team__image img {
+    width: 100%;
+    height: 400px;
+    object-fit: cover;
+    border-radius: var(--radius-lg);
+    transition: transform var(--transition-base);
+}
+
+.team__image:hover img {
+    transform: scale(1.05);
+}
+
+.team__info {
+    padding: var(--space-md);
+}
+
+.team__subtitle {
+    font-size: 1.5rem;
+    font-weight: 600;
+    color: var(--color-primary);
+    margin-bottom: var(--space-md);
+    position: relative;
+}
+
+.team__subtitle::after {
+    content: '';
+    position: absolute;
+    bottom: -8px;
+    left: 0;
+    width: 60px;
+    height: 3px;
+    background: linear-gradient(90deg, #dc267f, #228be6);
+    border-radius: 2px;
+}
+
+.team__description {
+    font-size: 1.1rem;
+    line-height: 1.7;
+    color: var(--color-text);
+    margin-bottom: var(--space-lg);
+}
+
+.team__achievements {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: var(--space-md);
+}
+
+.achievement {
+    text-align: center;
+    padding: var(--space-md);
+    background: var(--color-background);
+    border-radius: var(--radius-lg);
+    border: 2px solid transparent;
+    background-clip: padding-box;
+    position: relative;
+    transition: all var(--transition-base);
+}
+
+.achievement::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    padding: 2px;
+    background: linear-gradient(135deg, #dc267f, #228be6, #ffc107);
+    border-radius: var(--radius-lg);
+    mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+    mask-composite: exclude;
+    opacity: 0;
+    transition: opacity var(--transition-base);
+}
+
+.achievement:hover::before {
+    opacity: 1;
+}
+
+.achievement:hover {
+    transform: translateY(-4px);
+    box-shadow: var(--shadow-lg);
+}
+
+.achievement__number {
+    display: block;
+    font-size: 2rem;
+    font-weight: 700;
+    color: var(--color-primary);
+    margin-bottom: var(--space-xs);
+    background: linear-gradient(135deg, #dc267f, #228be6);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+.achievement__text {
+    font-size: 0.875rem;
+    color: var(--color-text-muted);
+    font-weight: 500;
+}
+
+/* Responsive design for team section */
+@media (max-width: 768px) {
+    .team__content {
+        grid-template-columns: 1fr;
+        gap: var(--space-lg);
+        text-align: center;
+    }
+    
+    .team__image {
+        max-width: 400px;
+        margin: 0 auto;
+    }
+    
+    .team__image img {
+        height: 300px;
+    }
+    
+    .team__achievements {
+        grid-template-columns: 1fr;
+        gap: var(--space-sm);
+    }
+}
+
+@media (max-width: 480px) {
+    .team__achievements {
+        grid-template-columns: 1fr;
+    }
+    
+    .achievement__number {
+        font-size: 1.5rem;
+    }
+    
+    .team__image img {
+        height: 250px;
+    }
 }
 
 /* ===== STATS SECTION ===== */

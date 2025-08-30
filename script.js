@@ -31,30 +31,31 @@
     const translations = {
         ru: {
             // Page meta
-            page_title: 'Global Consalt - Консалтинг для вашего будущего',
-            page_description: 'Global Consalt - образовательный консалтинг для поступления в лучшие вузы. Помощь студентам в достижении их академических целей.',
-            og_title: 'Global Consalt - Консалтинг для вашего будущего',
-            og_description: 'Образовательный консалтинг для поступления в лучшие вузы. Помощь студентам в достижении их академических целей.',
-            twitter_title: 'Global Consalt - Консалтинг для вашего будущего',
-            twitter_description: 'Образовательный консалтинг для поступления в лучшие вузы.',
+            page_title: 'Global Consalt - Поступление в корейские университеты',
+            page_description: 'Global Consalt - образовательный консалтинг для поступления в престижные университеты Южной Кореи. Помощь студентам в достижении их академических целей в Корее.',
+            og_title: 'Global Consalt - Поступление в корейские университеты',
+            og_description: 'Образовательный консалтинг для поступления в престижные университеты Южной Кореи. Помощь студентам в достижении их академических целей.',
+            twitter_title: 'Global Consalt - Поступление в корейские университеты',
+            twitter_description: 'Образовательный консалтинг для поступления в университеты Южной Кореи.',
             
             // Navigation
             nav_about: 'О нас',
             nav_services: 'Услуги',
+            nav_team: 'Команда',
             nav_clients: 'Клиенты',
             nav_contacts: 'Контакты',
             nav_menu_open: 'Открыть меню',
             nav_menu_close: 'Закрыть меню',
             
             // Hero section
-            hero_title: 'Консалтинг для вашего будущего',
-            hero_subtitle: 'Мы помогаем студентам поступать в лучшие университеты мира и достигать своих академических целей через профессиональный образовательный консалтинг.',
+            hero_title: 'Поступление в корейские университеты',
+            hero_subtitle: 'Мы помогаем студентам поступать в престижные университеты Южной Кореи и достигать своих академических целей через профессиональный образовательный консалтинг.',
             hero_telegram: 'Связаться в Telegram',
             hero_call: 'Позвонить',
             
             // About section
             about_title: 'О нас',
-            about_text: 'Global Consalt — это команда опытных экспертов в области образовательного консалтинга. Мы специализируемся на помощи студентам в поступлении в лучшие университеты, подготовке документов и сопровождении на всех этапах обучения.',
+            about_text: 'Global Consalt — это команда опытных экспертов в области образовательного консалтинга по Южной Корее. Мы специализируемся на помощи студентам в поступлении в такие университеты как Seoul National University, Yonsei, Korea University, подготовке документов и сопровождении на всех этапах обучения.',
             feature_expertise: 'Экспертность',
             feature_expertise_text: 'Многолетний опыт в образовательной сфере',
             feature_reliability: 'Надёжность',
@@ -67,15 +68,24 @@
             // Services section
             services_title: 'Услуги',
             service_preparation: 'Подготовка к экзаменам',
-            service_preparation_desc: 'Комплексная подготовка к IELTS, TOEFL, SAT и другим вступительным экзаменам для поступления в зарубежные вузы.',
-            service_selection: 'Выбор вуза',
-            service_selection_desc: 'Подбор оптимального университета с учётом ваших академических целей, бюджета и личных предпочтений.',
+            service_preparation_desc: 'Комплексная подготовка к TOPIK, IELTS, а также к внутренним экзаменам корейских университетов.',
+            service_selection: 'Выбор университета в Корее',
+            service_selection_desc: 'Подбор оптимального корейского университета с учётом ваших академических целей, бюджета и личных предпочтений.',
             service_documents: 'Оформление документов',
-            service_documents_desc: 'Полное сопровождение при подготовке и подаче всех необходимых документов для поступления.',
+            service_documents_desc: 'Полное сопровождение при подготовке и подаче всех необходимых документов для поступления в корейские университеты.',
             service_visa: 'Визовая поддержка',
-            service_visa_desc: 'Помощь в оформлении студенческой визы и подготовка к собеседованию в консульстве.',
+            service_visa_desc: 'Помощь в оформлении студенческой визы в Южную Корею и подготовка к собеседованию в консульстве.',
             service_support: 'Поддержка студентов',
-            service_support_desc: 'Консультации и поддержка студентов в процессе обучения за рубежом, включая адаптацию и решение академических вопросов.',
+            service_support_desc: 'Консультации и поддержка студентов в процессе обучения в Корее, включая адаптацию, культурное погружение и решение академических вопросов.',
+            
+            // Team section
+            team_title: 'Наша команда',
+            team_subtitle: 'Профессионалы с опытом работы в Корее',
+            team_description: 'Наша команда состоит из опытных консультантов, которые лично жили и учились в Южной Корее. Мы глубоко понимаем корейскую культуру, образовательную систему и все нюансы поступления в корейские университеты.',
+            team_image_alt: 'Команда Global Consalt',
+            achievement_students: 'Успешных студентов',
+            achievement_universities: 'Партнерских университетов',
+            achievement_experience: 'Лет опыта в Корее',
             
             // Stats section
             stats_title: 'Нам доверяют',
@@ -119,30 +129,31 @@
         
         en: {
             // Page meta
-            page_title: 'Global Consalt - Consulting for Your Future',
-            page_description: 'Global Consalt - educational consulting for admission to top universities. Helping students achieve their academic goals.',
-            og_title: 'Global Consalt - Consulting for Your Future',
-            og_description: 'Educational consulting for admission to top universities. Helping students achieve their academic goals.',
-            twitter_title: 'Global Consalt - Consulting for Your Future',
-            twitter_description: 'Educational consulting for admission to top universities.',
+            page_title: 'Global Consalt - Admission to Korean Universities',
+            page_description: 'Global Consalt - educational consulting for admission to prestigious universities in South Korea. Helping students achieve their academic goals in Korea.',
+            og_title: 'Global Consalt - Admission to Korean Universities',
+            og_description: 'Educational consulting for admission to prestigious universities in South Korea. Helping students achieve their academic goals.',
+            twitter_title: 'Global Consalt - Admission to Korean Universities',
+            twitter_description: 'Educational consulting for admission to universities in South Korea.',
             
             // Navigation
             nav_about: 'About',
             nav_services: 'Services',
+            nav_team: 'Team',
             nav_clients: 'Clients',
             nav_contacts: 'Contacts',
             nav_menu_open: 'Open menu',
             nav_menu_close: 'Close menu',
             
             // Hero section
-            hero_title: 'Consulting for Your Future',
-            hero_subtitle: 'We help students get into the world\'s best universities and achieve their academic goals through professional educational consulting.',
+            hero_title: 'Admission to Korean Universities',
+            hero_subtitle: 'We help students get into prestigious universities in South Korea and achieve their academic goals through professional educational consulting and cultural adaptation support.',
             hero_telegram: 'Contact via Telegram',
             hero_call: 'Call Us',
             
             // About section
             about_title: 'About Us',
-            about_text: 'Global Consalt is a team of experienced experts in educational consulting. We specialize in helping students get into top universities, preparing documents, and providing support at all stages of education.',
+            about_text: 'Global Consalt is a team of experienced experts in educational consulting for South Korea. We specialize in helping students get into top Korean universities like Seoul National University, Yonsei, Korea University, preparing documents, and providing support at all stages of education.',
             feature_expertise: 'Expertise',
             feature_expertise_text: 'Years of experience in education',
             feature_reliability: 'Reliability',
@@ -155,15 +166,24 @@
             // Services section
             services_title: 'Services',
             service_preparation: 'Exam Preparation',
-            service_preparation_desc: 'Comprehensive preparation for IELTS, TOEFL, SAT and other entrance exams for admission to foreign universities.',
-            service_selection: 'University Selection',
-            service_selection_desc: 'Selection of the optimal university taking into account your academic goals, budget and personal preferences.',
+            service_preparation_desc: 'Comprehensive preparation for TOPIK, IELTS, and internal exams of Korean universities for successful admission to South Korean institutions.',
+            service_selection: 'Korean University Selection',
+            service_selection_desc: 'Selection of the optimal Korean university taking into account your academic goals, budget, and personal preferences.',
             service_documents: 'Document Processing',
-            service_documents_desc: 'Full support in preparing and submitting all necessary documents for admission.',
+            service_documents_desc: 'Full support in preparing and submitting all necessary documents for admission to Korean universities.',
             service_visa: 'Visa Support',
-            service_visa_desc: 'Assistance in obtaining a student visa and preparation for an interview at the consulate.',
+            service_visa_desc: 'Assistance in obtaining a student visa to South Korea and preparation for an interview at the Korean consulate.',
             service_support: 'Student Support',
-            service_support_desc: 'Consultations and support for students during their studies abroad, including adaptation and solving academic issues.',
+            service_support_desc: 'Consultations and support for students during their studies in Korea, including adaptation, cultural immersion, and solving academic issues.',
+            
+            // Team section
+            team_title: 'Our Team',
+            team_subtitle: 'Professionals with Experience Working in Korea',
+            team_description: 'Our team consists of experienced consultants who have personally lived and studied in South Korea. We deeply understand Korean culture, the educational system, and all the nuances of admission to Korean universities.',
+            team_image_alt: 'Global Consalt Team',
+            achievement_students: 'Successful Students',
+            achievement_universities: 'Partner Universities',
+            achievement_experience: 'Years of Experience in Korea',
             
             // Stats section
             stats_title: 'They Trust Us',
@@ -207,30 +227,31 @@
         
         uz: {
             // Page meta
-            page_title: 'Global Consalt - Kelajagingiz uchun Konsalting',
-            page_description: 'Global Consalt - eng yaxshi universitetlarga kirish uchun ta\'lim konsaltingi. Talabalarning akademik maqsadlariga erishishiga yordam.',
-            og_title: 'Global Consalt - Kelajagingiz uchun Konsalting',
-            og_description: 'Eng yaxshi universitetlarga kirish uchun ta\'lim konsaltingi. Talabalarning akademik maqsadlariga erishishiga yordam.',
-            twitter_title: 'Global Consalt - Kelajagingiz uchun Konsalting',
-            twitter_description: 'Eng yaxshi universitetlarga kirish uchun ta\'lim konsaltingi.',
+            page_title: 'Global Consalt - Koreya universitetlariga kirish',
+            page_description: 'Global Consalt - Janubiy Koreya prestijli universitetlariga kirish uchun ta\'lim konsaltingi. Talabalarning Koreyadagi akademik maqsadlariga erishishiga yordam.',
+            og_title: 'Global Consalt - Koreya universitetlariga kirish',
+            og_description: 'Janubiy Koreya prestijli universitetlariga kirish uchun ta\'lim konsaltingi. Talabalarning akademik maqsadlariga erishishiga yordam.',
+            twitter_title: 'Global Consalt - Koreya universitetlariga kirish',
+            twitter_description: 'Janubiy Koreya universitetlariga kirish uchun ta\'lim konsaltingi.',
             
             // Navigation
             nav_about: 'Biz haqimizda',
             nav_services: 'Xizmatlar',
+            nav_team: 'Jamoa',
             nav_clients: 'Mijozlar',
             nav_contacts: 'Kontaktlar',
             nav_menu_open: 'Menyuni ochish',
             nav_menu_close: 'Menyuni yopish',
             
             // Hero section
-            hero_title: 'Kelajagingiz uchun Konsalting',
-            hero_subtitle: 'Biz talabalarga dunyoning eng yaxshi universitetlariga kirish va professional ta\'lim konsaltingi orqali akademik maqsadlariga erishishda yordam beramiz.',
+            hero_title: 'Koreya universitetlariga kirish',
+            hero_subtitle: 'Biz talabalarga Janubiy Koreyaning prestijli universitetlariga kirish va professional ta\'lim konsaltingi hamda madaniy moslashuv yordami orqali akademik maqsadlariga erishishda yordam beramiz.',
             hero_telegram: 'Telegram orqali bog\'lanish',
             hero_call: 'Qo\'ng\'iroq qiling',
             
             // About section
             about_title: 'Biz haqimizda',
-            about_text: 'Global Consalt - ta\'lim konsaltingi sohasida tajribali mutaxassislar jamoasi. Biz talabalarga eng yaxshi universitetlarga kirish, hujjatlarni tayyorlash va ta\'limning barcha bosqichlarida yordam berishga ixtisoslashganmiz.',
+            about_text: 'Global Consalt - Janubiy Koreya bo\'yicha ta\'lim konsaltingi sohasida tajribali mutaxassislar jamoasi. Biz talabalarga Seoul National University, Yonsei, Korea University kabi eng yaxshi koreys universitetlariga kirish, hujjatlarni tayyorlash va ta\'limning barcha bosqichlarida yordam berishga ixtisoslashganmiz.',
             feature_expertise: 'Tajriba',
             feature_expertise_text: 'Ta\'lim sohasida ko\'p yillik tajriba',
             feature_reliability: 'Ishonchlilik',
@@ -243,15 +264,24 @@
             // Services section
             services_title: 'Xizmatlar',
             service_preparation: 'Imtihonlarga Tayyorlash',
-            service_preparation_desc: 'Xorijiy universitetlarga kirish uchun IELTS, TOEFL, SAT va boshqa kirish imtihonlariga kompleks tayyorgarlik.',
-            service_selection: 'Universitet Tanlash',
-            service_selection_desc: 'Akademik maqsadlaringiz, byudjetingiz va shaxsiy afzalliklaringizni hisobga olgan holda optimal universitetni tanlash.',
+            service_preparation_desc: 'Koreys universitetlariga muvaffaqiyatli kirish uchun TOPIK, IELTS va koreys universitetlarining ichki imtihonlariga kompleks tayyorgarlik.',
+            service_selection: 'Koreys Universiteti Tanlash',
+            service_selection_desc: 'Akademik maqsadlaringiz, byudjetingiz va shaxsiy afzalliklaringizni hisobga olgan holda optimal koreys universitetini tanlash.',
             service_documents: 'Hujjatlarni Rasmiylashtirish',
-            service_documents_desc: 'Kirish uchun zarur bo\'lgan barcha hujjatlarni tayyorlash va topshirishda to\'liq yordam.',
+            service_documents_desc: 'Koreys universitetlariga kirish uchun zarur bo\'lgan barcha hujjatlarni tayyorlash va topshirishda to\'liq yordam.',
             service_visa: 'Viza Yordami',
-            service_visa_desc: 'Talaba vizasini rasmiylashtirish va konsullikda suhbatga tayyorlanishda yordam.',
+            service_visa_desc: 'Janubiy Koreyaga talaba vizasini rasmiylashtirish va Koreya konsulligida suhbatga tayyorlanishda yordam.',
             service_support: 'Talabalar Yordami',
-            service_support_desc: 'Xorijda o\'qish jarayonida talabalarga konsultatsiya va yordam, shu jumladan moslashuv va akademik masalalarni hal qilish.',
+            service_support_desc: 'Koreyada o\'qish jarayonida talabalarga konsultatsiya va yordam, shu jumladan moslashuv, madaniy sho\'ng\'ish va akademik masalalarni hal qilish.',
+            
+            // Team section
+            team_title: 'Bizning Jamoa',
+            team_subtitle: 'Koreyada Ish Tajribasi Bo\'lgan Mutaxassislar',
+            team_description: 'Bizning jamoa Janubiy Koreyada shaxsan yashagan va ta\'lim olgan tajribali maslahatchilardan iborat. Biz koreys madaniyati, ta\'lim tizimi va koreys universitetlariga kirish barcha nozik tomonlarini chuqur tushunamiz.',
+            team_image_alt: 'Global Consalt Jamoasi',
+            achievement_students: 'Muvaffaqiyatli Talabalar',
+            achievement_universities: 'Hamkor Universitetlar',
+            achievement_experience: 'Koreyada Ish Tajribasi',
             
             // Stats section
             stats_title: 'Bizga Ishonishadi',
