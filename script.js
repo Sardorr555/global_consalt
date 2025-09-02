@@ -48,7 +48,7 @@
             nav_menu_close: 'Закрыть меню',
             
             // Hero section
-            hero_title: 'Поступление в корейские университеты',
+            hero_title: '🇰🇷 Поступление в корейские университеты',
             hero_subtitle: 'Мы помогаем студентам поступать в престижные университеты Южной Кореи и достигать своих академических целей через профессиональный образовательный консалтинг.',
             hero_telegram: 'Связаться в Telegram',
             hero_call: 'Позвонить',
@@ -146,7 +146,7 @@
             nav_menu_close: 'Close menu',
             
             // Hero section
-            hero_title: 'Admission to Korean Universities',
+            hero_title: '🇰🇷 Admission to Korean Universities',
             hero_subtitle: 'We help students get into prestigious universities in South Korea and achieve their academic goals through professional educational consulting and cultural adaptation support.',
             hero_telegram: 'Contact via Telegram',
             hero_call: 'Call Us',
@@ -244,7 +244,7 @@
             nav_menu_close: 'Menyuni yopish',
             
             // Hero section
-            hero_title: 'Koreya universitetlariga kirish',
+            hero_title: '🇰🇷 Koreya universitetlariga kirish',
             hero_subtitle: 'Biz talabalarga Janubiy Koreyaning prestijli universitetlariga kirish va professional ta\'lim konsaltingi hamda madaniy moslashuv yordami orqali akademik maqsadlariga erishishda yordam beramiz.',
             hero_telegram: 'Telegram orqali bog\'lanish',
             hero_call: 'Qo\'ng\'iroq qiling',
